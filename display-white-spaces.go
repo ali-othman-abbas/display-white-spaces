@@ -14,6 +14,8 @@ func DisplayWhiteSpace(format string) string {
 			res = append(res, '\\', 'v')
 		case ' ':
 			res = append(res, '\\', 's')
+		default:
+			res = append(res, char)
 		}
 	}
 
